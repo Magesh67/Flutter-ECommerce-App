@@ -25,10 +25,10 @@ This project demonstrates Pratical Flutter Development ,skills, including state 
   ## Application Screenshots
 
 ### Home Screen
-![Home](Home_Screen%20.png.png)
+![Home](Home_Screen.png.png)
 
 ### Product Search
-![Search](Product_search%20.png.png)
+![Search](Product_search.png.png)
 
 ### Shopping Cart
 ![Cart](Cart_page.png.png)
