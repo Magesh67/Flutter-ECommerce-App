@@ -31,10 +31,10 @@ This project demonstrates Pratical Flutter Development ,skills, including state 
 ![Search](Product_search%20.png.png)
 
 ### Shopping Cart
-![Cart](screenshots20%/cart.png.png)
+![Cart](Cart_page.png.png)
 
 ### Product Details
-![Product Details](screenshots20%/product_details.png.png)
+![Product Details](Product_details.png.png)
 
   ## Project Objective
   
